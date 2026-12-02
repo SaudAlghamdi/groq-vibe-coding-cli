@@ -1,1 +1,5 @@
 groqcode
+
+# Local config with API key
+config.yaml
+.DS_Store
